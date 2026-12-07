@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Finn Rosner</title>
+<meta name="description" content="Kontakt zu Finn Rosner per E-Mail, LinkedIn, itch.io oder GitHub.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top">
+  <a class="brand" href="index.html">Finn Rosner</a>
+  <div class="menu">
+  <a href="stadtpuls.html">Stadtpuls</a>
+  <a href="dispatch-95.html">Dispatch 95</a>
+  <a href="index.html#skills">Skills</a>
+  <a href="index.html#chess"><span lang="de">Schach</span><span lang="en">Chess</span></a>
+  <a href="index.html#about"><span lang="de">Werdegang</span><span lang="en">Journey</span></a>
+  <a href="kontakt.html" aria-current="page"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+  </div>
+  <div class="lang" role="group" aria-label="Sprache / Language">
+    <button type="button" data-set="de">DE</button><button type="button" data-set="en">EN</button>
+  </div>
+</nav>
+<main>
+<section class="wrap contact-head">
+  <h1 class="grad"><span lang="de">Kontakt</span><span lang="en">Contact</span></h1>
+  <p class="lead" lang="de">Du hast Feedback zu meinen Spielen, einen Praktikumsplatz oder einen Ferienjob in der Softwareentwicklung? Ich freue mich über deine Nachricht.</p><p class="lead" lang="en">Feedback on my games, an internship or a holiday job in software development? I am happy to hear from you.</p>
+</section>
+<div class="wrap contact">
+  <form id="mailform" class="box">
+    <h2><span lang="de">Nachricht schreiben</span><span lang="en">Write a message</span></h2>
+    <label for="f-name"><span lang="de">Dein Name</span><span lang="en">Your name</span></label>
+    <input id="f-name" name="name" autocomplete="name" required>
+    <label for="f-topic"><span lang="de">Worum geht es?</span><span lang="en">What is it about?</span></label>
+    <select id="f-topic" name="topic">
+      <option value="Feedback Stadtpuls">Feedback: Stadtpuls</option>
+      <option value="Feedback Dispatch 95">Feedback: Dispatch 95</option>
+      <option value="Praktikum / Ferienjob">Praktikum, Ferienjob / Internship</option>
+      <option value="Kontakt">Sonstiges / Other</option>
+    </select>
+    <label for="f-msg"><span lang="de">Nachricht</span><span lang="en">Message</span></label>
+    <textarea id="f-msg" name="msg" rows="6" required></textarea>
+    <button class="btn" type="submit"><span lang="de">In meinem Mailprogramm öffnen</span><span lang="en">Open in my mail app</span></button>
+    <p class="note" lang="de">Es wird nichts auf dieser Seite gespeichert. Du sendest die E-Mail selbst ab.</p><p class="note" lang="en">Nothing is stored on this site. You send the email yourself.</p>
+  </form>
+  <div class="ways">
+    <a class="box tilt way" href="mailto:finn.rosner@outlook.com"><h3><span lang="de">E-Mail</span><span lang="en">Email</span></h3><strong>finn.rosner@outlook.com</strong><p lang="de">Für Anfragen und Bewerbungsthemen</p><p lang="en">For enquiries and opportunities</p></a>
+    <a class="box tilt way" href="https://www.linkedin.com/in/finn-rosner/"><h3>LinkedIn</h3><strong>finn-rosner</strong><p lang="de">Vernetzen und Neuigkeiten</p><p lang="en">Connect and follow updates</p></a>
+    <a class="box tilt way" href="https://nurous-22.itch.io"><h3>itch.io</h3><strong>nurous-22</strong><p lang="de">Meine Spiele spielen und kommentieren</p><p lang="en">Play and comment on my games</p></a>
+    <a class="box tilt way" href="https://github.com/Nurous-lang"><h3>GitHub</h3><strong>Nurous-lang</strong><p lang="de">Mein Code-Profil</p><p lang="en">My code profile</p></a>
+  </div>
+</div>
+</main>
+
+<dialog id="zoom" aria-label="Screenshot"><form method="dialog"><button>✕</button></form><img alt=""></dialog>
+<script src="site.js"></script>
+</body>
+</html>

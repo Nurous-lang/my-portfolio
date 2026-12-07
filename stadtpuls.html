@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stadtpuls – City-Builder von Finn Rosner</title>
+<meta name="description" content="Stadtpuls: ein City-Builder über Verkehr und Versorgung. Kostenloser Playtest für Windows.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top">
+  <a class="brand" href="index.html">Finn Rosner</a>
+  <div class="menu">
+  <a href="stadtpuls.html" aria-current="page">Stadtpuls</a>
+  <a href="dispatch-95.html">Dispatch 95</a>
+  <a href="index.html#skills">Skills</a>
+  <a href="index.html#chess"><span lang="de">Schach</span><span lang="en">Chess</span></a>
+  <a href="index.html#about"><span lang="de">Werdegang</span><span lang="en">Journey</span></a>
+  <a href="kontakt.html"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+  </div>
+  <div class="lang" role="group" aria-label="Sprache / Language">
+    <button type="button" data-set="de">DE</button><button type="button" data-set="en">EN</button>
+  </div>
+</nav>
+<main>
+<header class="hero " style="--img:url(assets/stadtpuls-city.jpg)">
+  <div class="wrap">
+    <h1>Stadtpuls</h1>
+    <p lang="de">Du baust das Netz. Die Stadt folgt.</p><p lang="en">Build the network and the city follows.</p>
+    <div class="actions"><a class="btn" href="https://nurous-22.itch.io/stadtpuls"><span lang="de">Playtest herunterladen</span><span lang="en">Download the playtest</span></a></div>
+  </div>
+</header><dl class="facts wrap"><div><dt><span lang="de">Genre</span><span lang="en">Genre</span></dt><dd><span lang="de">City-Builder</span><span lang="en">City builder</span></dd></div><div><dt><span lang="de">Plattform</span><span lang="en">Platform</span></dt><dd>Windows</dd></div><div><dt><span lang="de">Stand</span><span lang="en">Status</span></dt><dd><span lang="de">Playtest</span><span lang="en">Playtest</span></dd></div><div><dt><span lang="de">Entwicklung</span><span lang="en">Development</span></dt><dd><span lang="de">Solo, seit November 2026</span><span lang="en">Solo, since November 2026</span></dd></div></dl>
+<section class="wrap two">
+  <div>
+    <h2><span lang="de">Das Spiel</span><span lang="en">The game</span></h2>
+    <p class="lead" lang="de">Die Stadt wächst von selbst. Du planst, was sie am Laufen hält: Straßen, Busse, Trams, U-Bahn und die Versorgung.</p><p class="lead" lang="en">The city grows on its own. You plan what keeps it running: roads, buses, trams, metro and utilities.</p>
+  </div>
+  <div>
+    <div class="video">
+      <img src="assets/trailer.jpg" alt="">
+      <button type="button" class="btn" id="play"><span lang="de">Trailer abspielen</span><span lang="en">Play trailer</span></button>
+    </div>
+    <p class="note" lang="de">Beim Abspielen wird das Video von YouTube (Google) geladen.</p><p class="note" lang="en">Playing loads the video from YouTube (Google).</p>
+    <p class="note"><a href="https://www.youtube.com/watch?v=iYEsuYKZOZw" target="_blank" rel="noopener"><span lang="de">Trailer direkt auf YouTube ansehen</span><span lang="en">Watch the trailer on YouTube</span></a></p>
+  </div>
+</section>
+<section class="wrap"><h2><span lang="de">Aus dem Spiel</span><span lang="en">From the game</span></h2><div class="gallery"><button type="button" class="shot "><img src="assets/sp-1.jpg" loading="lazy" alt="Die Stadt wächst von selbst / the city grows on its own"></button><button type="button" class="shot "><img src="assets/sp-2.jpg" loading="lazy" alt="Jeder Pendler findet seinen Weg / every commuter finds a way"></button><button type="button" class="shot "><img src="assets/sp-3.jpg" loading="lazy" alt="Tag und Nacht / day and night"></button><button type="button" class="shot "><img src="assets/stadtpuls.jpg" loading="lazy" alt="Hauptmenü / main menu"></button></div><p class="note" lang="de">Auto, Bus oder zu Fuß: Tausende Wege werden jeden Morgen neu berechnet. Berufsverkehr, Abende und Nachtverkehr gehören dazu.</p><p class="note" lang="en">Car, bus or on foot: thousands of trips are recalculated every morning, with rush hour, evenings and night service.</p></section>
+<section class="band">
+  <div class="wrap">
+    <h2><span lang="de">Einblick in die Entwicklung</span><span lang="en">Behind the development</span></h2>
+    <div class="three">
+      <div><h3><span lang="de">Stadtwachstum</span><span lang="en">City growth</span></h3><p lang="de">Die Stadt soll von selbst wachsen, glaubwürdig wirken und auf dein Verkehrsnetz reagieren. Das ist eine der schwierigsten Aufgaben im Projekt.</p><p lang="en">The city should grow on its own, feel believable and respond to your network. It is one of the hardest tasks in the project.</p></div>
+      <div><h3>Balancing</h3><p lang="de">Planung soll sich lohnen, ohne dass das Spiel zu leicht oder zu frustrierend wird. Dafür brauche ich Tester.</p><p lang="en">Planning should pay off without the game becoming too easy or too frustrating. This is why I need testers.</p></div>
+      <div><h3><span lang="de">Von Electron zu Godot</span><span lang="en">From Electron to Godot</span></h3><p lang="de">Der Playtest läuft auf Electron. Gerade baue ich das Spiel in Godot neu auf: für Performance, bessere Grafik und die Werkzeuge einer echten Game-Engine.</p><p lang="en">The playtest runs on Electron. I am rebuilding the game in Godot: for performance, better graphics and the tools of a real game engine.</p></div>
+    </div>
+  </div>
+</section>
+<section class="wrap" id="wachstum">
+  <h2><span lang="de">So wächst die Stadt</span><span lang="en">How the city grows</span></h2>
+  <p class="lead" lang="de">Die Stadt soll von selbst wachsen und trotzdem nachvollziehbar bleiben. Meine Lösung sind drei Fragen, die das Spiel alle paar Sekunden stellt.</p><p class="lead" lang="en">The city should grow on its own and still make sense. My solution is three questions the game asks every few seconds.</p>
+  <div class="three">
+    <div><h3><span lang="de">Was fehlt?</span><span lang="en">What is missing?</span></h3><p lang="de">Das Spiel vergleicht Arbeiter und Arbeitsplätze. Fehlen Jobs, kommen Läden, Betriebe oder Büros. Fehlen Arbeiter, kommen Wohnhäuser. Hohe Steuern bremsen den Zuzug.</p><p lang="en">The game compares workers and jobs. Too few jobs brings shops, workshops or offices. Too few workers brings homes. High taxes slow arrivals down.</p></div>
+    <div><h3><span lang="de">Wo ist Platz?</span><span lang="en">Where is room?</span></h3><p lang="de">Ist kein Bauplatz frei, legt die Stadt selbst eine Wohnstraße an. Meist schließt sie zuerst eine Sackgasse, damit Blöcke entstehen. Brücken baut sie nicht, und durch Häuser baut sie nicht hindurch.</p><p lang="en">With no free plot the city lays a residential street itself. It usually closes a dead end first, so blocks form. It builds no bridges and never through houses.</p></div>
+    <div><h3><span lang="de">Lohnt sich der Ausbau?</span><span lang="en">Is it worth upgrading?</span></h3><p lang="de">Ein Haus wird erst größer, wenn Wege schnell genug sind, Strom, Wasser und Dienste stimmen und Platz da ist. Sonst bleibt es klein oder verfällt. So entscheidet dein Netz über die Stadt.</p><p lang="en">A house only grows when trips are fast enough, power, water and services work and there is room. Otherwise it stays small or decays. So your network shapes the city.</p></div>
+  </div>
+  <figure class="code">
+    <pre tabindex="0"><code>function demand() {
+  const workers = workerCount(),
+        jobs = S.buildings.reduce((s, b) => s + jobsOf(b), 0);
+  return { workers, jobs,
+    res: Math.max(0, Math.round(jobs * 1.05 - workers + 4)),
+    job: Math.max(0, Math.round(workers - jobs)) };
+}</code></pre>
+    <figcaption><span lang="de">Ausschnitt aus der Simulation der Playtest-Version (JavaScript): Hier entsteht die Nachfrage. Der Faktor 1,05 und die 4 sorgen dafür, dass immer etwas Zuzug möglich bleibt, wenn es Arbeit gibt.</span><span lang="en">From the simulation of the playtest version (JavaScript): this is where demand comes from. The factor 1.05 and the 4 keep some room for newcomers when there is work.</span></figcaption>
+  </figure>
+</section>
+<section class="wrap" id="roadmap">
+  <h2>Roadmap</h2>
+  <div class="snake">
+    <div class="leg done"><h3><span lang="de">Fertig</span><span lang="en">Done</span><small class="why" lang="de">Das steht schon.</small><small class="why" lang="en">This is already in.</small></h3><ol><li><span lang="de">Prototyp und Playtest</span><span lang="en">Prototype and playtest</span></li><li><span lang="de">Neue Karte in Godot</span><span lang="en">New map in Godot</span></li><li><span lang="de">Straßen und Kreisverkehr</span><span lang="en">Roads and roundabouts</span></li><li><span lang="de">Sichtbare Linien</span><span lang="en">Visible lines</span></li><li><span lang="de">Stau als Spielziel</span><span lang="en">Jams as a goal</span></li></ol></div>
+    <div class="leg now"><h3><span lang="de">Gerade</span><span lang="en">Now</span><span class="here"><span lang="de">Hier bin ich</span><span lang="en">I am here</span></span><small class="why" lang="de">Daran sitze ich.</small><small class="why" lang="en">What I am working on.</small></h3><ol><li><span lang="de">Umbau auf Godot</span><span lang="en">Rebuild in Godot</span></li><li><span lang="de">Playtest auswerten</span><span lang="en">Evaluate the playtest</span></li></ol></div>
+    <div class="leg next"><h3><span lang="de">Als Nächstes</span><span lang="en">Next</span><small class="why" lang="de">Mehr zu planen und zu sehen.</small><small class="why" lang="en">More to plan and to see.</small></h3><ol><li><span lang="de">Godot-Testversion</span><span lang="en">Godot test version</span></li><li><span lang="de">Mehr Verkehrsmittel</span><span lang="en">More transport types</span></li><li><span lang="de">Neue Karten</span><span lang="en">New maps</span></li><li><span lang="de">Statistiken</span><span lang="en">Statistics</span></li></ol></div>
+    <div class="leg next"><h3><span lang="de">Danach</span><span lang="en">Later</span><small class="why" lang="de">Feinschliff für Einsteiger.</small><small class="why" lang="en">Polish for new players.</small></h3><ol><li><span lang="de">Tutorial</span><span lang="en">Tutorial</span></li><li>Balancing</li><li><span lang="de">Mehr Grafik</span><span lang="en">More art</span></li><li><span lang="de">und noch mehr …</span><span lang="en">and more …</span></li></ol></div>
+    <div class="leg goal"><h3><span lang="de">Ziel</span><span lang="en">Goal</span><small class="why" lang="de">Da will ich hin.</small><small class="why" lang="en">Where I want to get.</small></h3><ol><li><span lang="de">Steam-Seite mit Wunschliste</span><span lang="en">Steam page with wishlist</span></li><li><span lang="de">Release auf Steam</span><span lang="en">Release on Steam</span></li></ol></div>
+  </div>
+</section>
+<section class="wrap" id="minispiel">
+  <h2><span lang="de">Zieh deine erste Linie</span><span lang="en">Draw your first line</span></h2>
+  <p lang="de">Genau das macht mir an Stadtpuls Spaß: aus verstreuten Stadtteilen ein Netz zu planen. Probier es selbst: Klicke alle Stadtteile an und halte die Linie so kurz wie möglich.</p><p lang="en">This is what I enjoy about Stadtpuls: turning scattered districts into a network. Try it yourself: click every district and keep the line as short as you can.</p>
+  <div id="linegame" class="game">
+    <svg viewBox="0 0 600 340" role="group" aria-label="Minispiel / mini game"></svg>
+    <div class="gamebar"><output id="linescore" aria-live="polite"></output><button type="button" class="btn ghost" id="linereset"><span lang="de">Neu anfangen</span><span lang="en">Start over</span></button></div>
+  </div>
+</section>
+<section class="wrap">
+  <div>
+    <h2><span lang="de">Mittesten</span><span lang="en">Join the test</span></h2>
+    <p lang="de">Der Playtest ist kostenlos und dauert 30 bis 60 Minuten. Mich interessiert: Wann wurde dir langweilig? Was war unklar? Was ging kaputt?</p><p lang="en">The playtest is free and takes 30 to 60 minutes. I want to know: when did you get bored? What was unclear? What broke?</p>
+    <div class="actions"><a class="btn" href="https://nurous-22.itch.io/stadtpuls"><span lang="de">Playtest herunterladen</span><span lang="en">Download the playtest</span></a></div>
+    <p class="note" lang="de">Das Spiel ist nicht signiert. Bei der Windows-Warnung „Weitere Informationen“, dann „Trotzdem ausführen“.</p><p class="note" lang="en">The game is not signed. If Windows warns you, choose “More info”, then “Run anyway”.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap cta">
+    <div><h2><span lang="de">Lass uns reden</span><span lang="en">Let’s talk</span></h2>
+    <p lang="de">Feedback, Praktikum oder Ferienjob? Schreib mir.</p><p lang="en">Feedback, an internship or a holiday job? Write to me.</p></div>
+    <a class="btn" href="kontakt.html"><span lang="de">Kontakt aufnehmen</span><span lang="en">Get in touch</span></a>
+  </div>
+</footer>
+<dialog id="zoom" aria-label="Screenshot"><form method="dialog"><button>✕</button></form><img alt=""></dialog>
+<script src="site.js"></script>
+</body>
+</html>
