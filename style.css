@@ -272,9 +272,9 @@ form.box:hover{transform:none}
   .intro .netmap{order:-1}
 }
 @media(max-width:48rem){
-  html{scroll-padding-top:6rem}
+  html{scroll-padding-top:8rem}
   .top{gap:.35rem 1rem;padding:.6rem 1rem}
-  .menu{display:flex;order:3;width:100%;gap:1.25rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .menu{display:flex;flex-wrap:wrap;order:3;width:100%;gap:.25rem 1.25rem;white-space:nowrap}
   .top .lang{margin-left:0}
 }
 .phases{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
