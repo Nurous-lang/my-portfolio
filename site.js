@@ -24,9 +24,9 @@ zoom.onclick = e => { if (e.target === zoom) zoom.close(); };
 const play = document.getElementById('play');
 if (play) play.onclick = () => {
   // opened as a local file there is no referrer, so YouTube refuses to embed (error 153)
-  if (location.protocol === 'file:') return void window.open('https://www.youtube.com/watch?v=iYEsuYKZOZw', '_blank', 'noopener');
+  if (location.protocol === 'file:') return void window.open('https://www.youtube.com/watch?v=utxNK9nt5zs', '_blank', 'noopener');
   const f = document.createElement('iframe');
-  f.src = 'https://www.youtube-nocookie.com/embed/iYEsuYKZOZw?autoplay=1';
+  f.src = 'https://www.youtube-nocookie.com/embed/utxNK9nt5zs?autoplay=1';
   f.title = 'Stadtpuls Trailer';
   f.allow = 'autoplay; fullscreen; encrypted-media';
   f.referrerPolicy = 'strict-origin-when-cross-origin';
